@@ -2,7 +2,7 @@
 
 🐛 A curated catalog of original, finder-authored security research involving Microsoft products, services, and the Microsoft Security Response Center (MSRC).
 
-**255 writeups and talks. Latest publication: 2026-10-28.**
+**268 writeups and talks. Latest publication: 2026-11-26.**
 
 Originally based on [Awesome Google VRP Writeups](https://github.com/xdavidhu/awesome-google-vrp-writeups).
 
@@ -14,7 +14,17 @@ Found a missing technical writeup from the researcher or team that discovered th
 
 ### 2026
 
+- **[Nov 26 - $0]** [When a Security Fix Misses an Extraction Path: Investigating a PowerShell Windows CAB Path Traversal Vulnerability](https://medium.com/@sidhantchaurasiya12/when-a-security-fix-misses-an-extraction-path-investigating-a-powershell-windows-cab-path-02369e81239a) by [Sidhant Kumar Chaurasiya](https://medium.com/@sidhantchaurasiya12)
+- **[Nov 15 - $???]** [Race Against the (Mac)hine: Local Privilege Escalation in Microsoft Defender for macOS](https://spaceraccoon.dev/race-against-the-machine-defender-macos-lpe/) by [Eugene Lim](https://spaceraccoon.dev/)
+- **[Nov 12 - $???]** [TrustFall: When Windows TrustedInstaller Betrays Its Trust (CVE-2026-88235)](https://github.com/crisprss/CVE-2026-88235) by [h4urek and crispr](https://github.com/crisprss)
+- **[Nov 10 - $???]** [How a Missing Length Check in .NET Became My First CVE](https://devendrakumarsinha.medium.com/how-a-missing-length-check-in-net-became-my-first-cve-b6711d7cc153) by [Devendra Kumar Sinha](https://devendrakumarsinha.medium.com/)
+- **[Oct 29 - $???]** [BlueHat Asia 2026: My First Azure Bug — From a Single XSRF to Multiple Vulnerabilities](https://www.youtube.com/watch?v=Kzy7hvClv-I) by [Matthew Jensen and Sonal Shrivastava](https://www.microsoft.com/en-us/msrc/blog/2026/06/exploring-the-cloud-how-matthew-jensen-approaches-azure-security-research) · video
+- **[Oct 29 - $???]** [BlueHat Asia 2026: Weaponizing Client-Side Chains to Shatter Cloud Identity and AI Boundaries](https://www.youtube.com/watch?v=PTgzSQ4WY9A) by [Asem Eleraky](https://x.com/Melotover) · video
+- **[Oct 29 - $???]** [BlueHat Asia 2026: Change a Workflow to a Shell — Flow2Shell SharePoint Pre-Auth RCE Chain](https://www.youtube.com/watch?v=hZYcAcodWGQ) by [Chieh-Yuan "Chumy" Tsai and Katherine Chen](https://x.com/rm_rf_chumy) · video
+- **[Oct 29 - $???]** [BlueHat Asia 2026: Local Elevation of Privilege and Hyper-V Guest-to-Host Remote Code Execution](https://www.youtube.com/watch?v=S0Jz0dCIAVY) by b2ahex and Zhu Qing · video
 - **[Oct 28 - $175,000]** [The Last Proof of Human Craft: Forging a Microsoft Edge Full Chain with Logic Bugs Only!](https://blog.orange.tw/posts/2026-10-the-last-proof-of-human-craft-browser-full-chain/) by [Orange Tsai](https://x.com/orange_8361)
+- **[Oct 28 - $???]** [BlueHat Asia 2026: PUT-ting on the Risk — How Swapping a Simple GET Request Netted Five Criticals](https://www.youtube.com/watch?v=yWLRl7wUfJ4) by [Vaisha Bernard and Cameron Vincent](https://labs.eye.security/) · video
+- **[Oct 28 - $???]** [BlueHat Asia 2026: Taking Control — Four Simple Paths to Own an Entra ID Account](https://www.youtube.com/watch?v=v6TLYrTiNEA) by [Félix Boulet and Callum Carney](https://ca.linkedin.com/in/felix-boulet) · video
 - **[Oct 23 - $???]** [AuthMask: We Made Microsoft Authenticator Hand Over Tokens to an App with Zero Permissions](https://enclave.ai/blog/authmask-we-made-microsoft-authenticator-hand-over-tokens) by [Ofek Levin](https://enclave.ai/research)
 - **[Oct 23 - $???]** [Signed, Sealed, and Relayed, NTLM-style: Bypassing LDAP Signing Through Reauthentication](https://specterops.io/blog/2026/10/23/ldap-signing-bypass-ntlm-relay/) by [Raj Patel](https://specterops.io/blog/)
 - **[Oct 13 - $???]** [CVE-2026-70190: .NET Elevation of Privilege Vulnerability](https://cbagriacik.github.io/cve/CVE-2026-70190/) by [Coşkun Bağrıaçık](https://cbagriacik.github.io/)
@@ -26,11 +36,13 @@ Found a missing technical writeup from the researcher or team that discovered th
 - **[Sep 30 - $???]** [From SELECT to SYSADMIN with SQL Copilot (CVE-2026-65669)](https://embracethered.com/blog/posts/2026/from-select-to-sysadmin-sql-copilot-bluehat-asia/) by [Johann Rehberger](https://x.com/wunderwuzzi)
 - **[Sep 25 - $5,000]** [How I Could’ve Accessed 17 Trillion Microsoft Records](https://blog.faav.net/how-i-couldve-accessed-17-trillion-microsoft-records) by [Faav](https://x.com/efaav)
 - **[Sep 25 - $???]** [From Debugging to Code Execution: RCE in Microsoft DevLabs’ DebugMCP?](https://www.imperva.com/blog/from-debugging-to-code-execution-rce-in-microsoft-devlabs-debugmcp/) by [Imperva Threat Research](https://www.imperva.com/blog/)
+- **[Sep 24 - $???]** [This Message Was Sent by Microsoft: Turning Microsoft Apps into Our Phishing Platform](https://www.youtube.com/watch?v=fYkEtpa6QPY) by [Keanu Nys](https://be.linkedin.com/in/keanunys) · video
 - **[Sep 21 - $???]** [Windows Exploitation Techniques: Dangling COM Object Registrations](https://projectzero.google/2026/09/windows-dangling-com.html) by [James Forshaw](https://projectzero.google/)
 - **[Sep 17 - $???]** [Bypassing VS Code Workspace Trust with a Single Link](https://remedio.io/research/vulnerability-disclosures/bypassing-vs-code-workspace-trust-with-a-single-link/) by [Omri Dar](https://remedio.io/research/)
 - **[Sep 15 - $???]** [Teams ConnectCall Audio Persistence - Security Disclosure](https://github.com/Tryptophan/teams-meeting-audio-vulnerability) by [Jacob Greenway](https://github.com/Tryptophan)
 - **[Sep 03 - $???]** [Read-Only Is a Lie: An Entra ID Privilege Escalation](https://cymulate.com/blog/entra-id-global-reader-privilege-escalation/) by [Cymulate Research Lab](https://cymulate.com/authors/cymulate-research-lab/)
 - **[Sep 03 - $???]** [Modern Adventures in Azure Privilege Escalation](https://www.netspi.com/blog/technical-blog/cloud-pentesting/modern-adventures-in-azure-privilege-escalation/) by [Thomas Elling and Karl Fosaaen](https://www.netspi.com/)
+- **[Sep 02 - $8,000]** [The $8,000 Shortcut: Hijacking Microsoft Edge via NTFS Directory Junctions](https://infosecwriteups.com/the-8-000-shortcut-hijacking-microsoft-edge-via-ntfs-directory-junctions-087e5fdf8c9d) by [Sachin Patil](https://0xsachin.dev/)
 - **[Aug 24 - $2,500]** [leaking Microsoft employee secrets through diagnostic data](https://careful.net/blog/powerlift/) by [careful and Doc](https://careful.net/)
 - **[Aug 19 - $5,000]** [$5,000 Bounty From Microsoft Teams Community Invitation Bypass (CVE-2025-49731)](https://www.kacateknologi.com/en/microsoft-teams-community-invitation-bypass-cve-2025-49731) by [Muhammad Alqi Fahrezi](https://www.kacateknologi.com/)
 - **[Aug 18 - $???]** [CoSnitch: When Your AI Assistant Becomes Its Own Whistleblower](https://www.varonis.com/blog/cosnitch) by [Lior Adar](https://www.varonis.com/blog)
@@ -58,6 +70,7 @@ Found a missing technical writeup from the researcher or team that discovered th
 - **[Jun 02 - $???]** [FlagLeft: We Found a Forgotten Flag That Turned Microsoft 365 Apps Into a Silent Account Takeover Pipeline for Billions of Users](https://enclave.ai/blog/flagleft-microsoft-365-android-forgotten-flag-account-takeover) by [Yanir Tsarimi](https://enclave.ai/research)
 - **[Jun 02 - $???]** [1-Click GitHub Token Stealing via a VSCode Bug](https://blog.ammaraskar.com/github-token-stealing/) by [Ammar Askar](https://blog.ammaraskar.com/)
 - **[May 28 - $???]** [MapRoot: A Tale of Two Zero-Days, Two Patches, Two Bypasses Leading to Cross-Tenant RCE on Microsoft Planetary Computer](https://enclave.ai/blog/maproot-two-cross-tenant-rce-on-microsoft-planetary-computer/) by [Yanir Tsarimi](https://enclave.ai/research)
+- **[May 27 - $???]** [BlueHat 2026: Pulling Strings — From User to Global Admin via appIdUris](https://www.youtube.com/watch?v=oqq37nAt8Ic) by [Dylan Ryan-Zilavy and Cameron Vincent](https://www.microsoft.com/en-us/msrc/blog/2025/07/rising-star-meet-dylan-msrcs-youngest-security-researcher) · video
 - **[May 23 - $0]** [VSCode Remote SSH — Setup Script Injection → RCE on Servers](https://github.com/Hijack-Everything/vscode-remote-ssh-rce) by [Suman Kumar Chakraborty](https://github.com/Hijack-Everything)
 - **[May 21 - $???]** [Envade: A Hidden env Becomes a One-Click Remote Code Execution in VS Code (CVE-2026-41613)](https://pages.oasis.security/rs/106-PZV-596/images/envade-technical-report.pdf) by [Elad Luz](https://www.oasis.security/research)
 - **[May 13 - $???]** [AKS RunCommand Vulnerability Enables Cross-Cluster Privilege Escalation](https://cymulate.com/blog/aks-runcommand-token-theft-cross-cluster-lateral-movement/) by [Ben Zamir](https://cymulate.com/authors/ben-zamir/)
