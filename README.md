@@ -2,7 +2,7 @@
 
 🐛 A curated catalog of original, finder-authored security research involving Microsoft products, services, and the Microsoft Security Response Center (MSRC).
 
-**268 writeups and talks. Latest publication: 2026-11-26.**
+**270 writeups and talks. Latest publication: 2026-11-26.**
 
 Originally based on [Awesome Google VRP Writeups](https://github.com/xdavidhu/awesome-google-vrp-writeups).
 
@@ -31,6 +31,8 @@ Found a missing technical writeup from the researcher or team that discovered th
 - **[Oct 13 - $???]** [CVE-2026-83736: Windows Kernel Elevation of Privilege Vulnerability](https://cbagriacik.github.io/cve/CVE-2026-83736/) by [Coşkun Bağrıaçık](https://cbagriacik.github.io/)
 - **[Oct 13 - $???]** [CVE-2026-85817 / CVE-2026-96251: Microsoft PowerShell Remote Code Execution Vulnerability](https://cbagriacik.github.io/cve/CVE-2026-96251/) by [Coşkun Bağrıaçık](https://cbagriacik.github.io/)
 - **[Oct 13 - $???]** [CVE-2026-96960: .NET and Visual Studio Denial of Service Vulnerability](https://cbagriacik.github.io/cve/CVE-2026-96960/) by [Coşkun Bağrıaçık](https://cbagriacik.github.io/)
+- **[Oct 13 - $???]** [CVE-2026-70161: .NET Elevation of Privilege Vulnerability](https://cbagriacik.github.io/cve/CVE-2026-70161/) by [Coşkun Bağrıaçık](https://cbagriacik.github.io/)
+- **[Oct 13 - $???]** [CVE-2026-96225: .NET Elevation of Privilege Vulnerability](https://cbagriacik.github.io/cve/CVE-2026-96225/) by [Coşkun Bağrıaçık](https://cbagriacik.github.io/)
 - **[Oct 13 - $0]** [Visual Studio Copilot and SSMS Remote Code Execution (CVE-2026-103572)](https://embracethered.com/blog/posts/2026/visual-studio-copilot-remote-code-execution/) by [Johann Rehberger](https://x.com/wunderwuzzi)
 - **[Oct 02 - $200,000]** [Azure’s Weakest Link - Five Full Cross-Tenant Compromises](https://www.binarysecurity.no/posts/2026/10/one-root-case) by [Haakon Wik Gulbrandsrud](https://www.binarysecurity.no/)
 - **[Sep 30 - $???]** [From SELECT to SYSADMIN with SQL Copilot (CVE-2026-65669)](https://embracethered.com/blog/posts/2026/from-select-to-sysadmin-sql-copilot-bluehat-asia/) by [Johann Rehberger](https://x.com/wunderwuzzi)

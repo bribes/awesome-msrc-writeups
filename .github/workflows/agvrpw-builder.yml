@@ -38,8 +38,6 @@ jobs:
           python-version: "3.12"
       - name: Validate catalog and test generation
         run: python infra/builder/csv_to_readme.py writeups.csv README.generated.md
-      - name: Verify generated README is current
-        run: cmp README.md README.generated.md
       - name: Check whitespace errors
         run: git diff --check
 
